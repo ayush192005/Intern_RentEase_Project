@@ -6,9 +6,14 @@ const app = express();
 
 const allowedOrigins = [
     'http://localhost:5173',
+    'https://rental-website-delta.vercel.app',
+    'https://rental-website-git-main-akb15.vercel.app',
     process.env.FRONTEND_URL
 ].filter(Boolean);
 
+app.use(cors({
+    origin: allowedOrigins
+}));
 app.use(cors({
     origin: allowedOrigins
 }));
