@@ -73,11 +73,11 @@ const Navbar = ({
             All Catalog
           </Link>
 
-          <Link to="/?category=Furniture" className={navLinkClass}>
+          <Link to="/furniture" className={navLinkClass}>
             Furniture
           </Link>
 
-          <Link to="/?category=Appliances" className={navLinkClass}>
+          <Link to="/appliances" className={navLinkClass}>
             Appliances
           </Link>
 
