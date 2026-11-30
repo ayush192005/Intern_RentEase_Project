@@ -168,7 +168,7 @@ const Navbar = ({
           </Link>
 
           <Link
-            to="/?category=Furniture"
+            to="/furniture"
             onClick={closeMenu}
             className={navLinkClass}
           >
@@ -176,7 +176,7 @@ const Navbar = ({
           </Link>
 
           <Link
-            to="/?category=Appliances"
+            to="/appliances"
             onClick={closeMenu}
             className={navLinkClass}
           >
@@ -240,3 +240,4 @@ const Navbar = ({
 };
 
 export default Navbar;
+
